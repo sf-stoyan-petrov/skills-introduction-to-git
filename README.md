@@ -45,3 +45,5 @@ blahbla
 2.Blah
 letzte Runde, bin müde
 Kaputt
+weitergehts
+neuerAnfang
